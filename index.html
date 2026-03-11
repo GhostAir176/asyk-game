@@ -1,0 +1,78 @@
+```html
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Асыки</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- Игровое поле -->
+
+<canvas id="gameCanvas"></canvas>
+
+
+<!-- Главное меню -->
+
+<div id="menu">
+
+<h1>Асыки</h1>
+
+<button id="playBtn">Играть</button>
+
+</div>
+
+
+<!-- Настройка игры -->
+
+<div id="setup" style="display:none;">
+
+<h2>Настройка игры</h2>
+
+<label>Количество игроков (2–4)</label>
+<br>
+<input type="number" id="playerCount" min="2" max="4" value="2">
+
+<br><br>
+
+<div id="playerNames"></div>
+
+<br>
+
+<label>Сложность</label>
+<br>
+
+<select id="difficulty">
+
+<option value="easy">Для начинающих</option>
+<option value="normal">Обычный</option>
+
+</select>
+
+<br><br>
+
+<button id="startGame">Начать игру</button>
+
+</div>
+
+
+<!-- Подключение файлов игры -->
+
+<script src="menu.js"></script>
+<script src="players.js"></script>
+<script src="physics.js"></script>
+<script src="game.js"></script>
+
+</body>
+
+</html>
+```

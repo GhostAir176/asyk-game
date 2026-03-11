@@ -1,0 +1,87 @@
+/* Общие настройки страницы */
+
+body {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background: #222;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+
+/* Игровое поле */
+
+#gameCanvas {
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: black;
+}
+
+
+/* Главное меню */
+
+#menu {
+    position: absolute;
+    top: 30%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+
+#menu h1 {
+    font-size: 50px;
+    margin-bottom: 30px;
+}
+
+
+/* Кнопки */
+
+button {
+    padding: 15px 30px;
+    font-size: 20px;
+    border: none;
+    border-radius: 10px;
+    margin: 10px;
+    background: #ffcc00;
+    cursor: pointer;
+}
+
+
+button:hover {
+    background: #ffaa00;
+}
+
+
+/* Экран настройки */
+
+#setup {
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+
+/* Поля ввода */
+
+input {
+    padding: 10px;
+    font-size: 18px;
+    margin: 10px;
+    border-radius: 8px;
+    border: none;
+}
+
+
+select {
+    padding: 10px;
+    font-size: 18px;
+    border-radius: 8px;
+    border: none;
+}
